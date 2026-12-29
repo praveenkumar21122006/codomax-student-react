@@ -1,6 +1,6 @@
-# Student Registration & Management App
+# codomax-student-react
 
-A responsive React application for registering and managing student records. Data is persisted in the browser's `localStorage`, with sample records loaded on first visit.
+Student Registration & Management App — a responsive React application for registering and managing student records. Data is persisted in the browser's `localStorage`, with sample records loaded on first visit.
 
 ## Features
 
